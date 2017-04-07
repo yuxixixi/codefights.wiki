@@ -1,1 +1,5 @@
-Welcome to the FreeCodeCamp-Code wiki!
+# 欢迎
+走过路过，给颗小星星~ 小白快速找题用 ctrl+f 查找
+# 关于我
+略略略
+
