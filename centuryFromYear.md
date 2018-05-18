@@ -10,20 +10,19 @@ centuryFromYear(year) = 20;
 For year = 1700, the output should be
 centuryFromYear(year) = 17.
 
-function centuryFromYear(year) {
-  let str = String(year);
-  
-  if (str.length < 3) {
-    return 1;
-  }
-  
-  let arrStr = str.split('');
-  
-  // remove the last 2 elements
-  let lastElements = arrStr.splice(arrStr.length-2);
-  
-  
-  let valueForIncreaseCentury = +(+lastElements[1] > 0);
-  
-  return parseInt(arrStr.join('')) + valueForIncreaseCentury;
-}
+
+    function centuryFromYear(year) {
+        if(1000<=year){
+            if(year%100==0){
+                return year/100;
+            } else {
+                return parseInt(year/100)+1;
+            }
+        } else if (100<year<=999){
+            if(year%100==0){
+                return year/100;
+            } else {
+                return parseInt(year/100)+1;
+            }
+        }
+    }
